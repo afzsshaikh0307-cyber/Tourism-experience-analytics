@@ -148,3 +148,4 @@ elif page == "Find Attractions":
                     file_name="attraction_recommendations.csv",
                     mime="text/csv"
                 )
+
